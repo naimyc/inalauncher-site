@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="InaLauncher">
+  <defs>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2458c8"/><stop offset="1" stop-color="#0c1a3c"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3a0"/><stop offset=".5" stop-color="#ffd24a"/><stop offset="1" stop-color="#f0681c"/></linearGradient>
+  </defs>
+  <path d="M32 2 58 17v30L32 62 6 47V17z" fill="url(#b)" stroke="#5fd4e8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M19 13h28l-2 8h-7l-5 9h7L32 43h13l-2 8H15l2-8h7l5-9h-7l8-13H17z" fill="url(#g)" stroke="#5a1e00" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>
